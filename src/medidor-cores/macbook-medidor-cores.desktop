@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+X-Pomar-Nome=medidorcores
+Name=Medidor de Cores
+Name[en]=Color Meter
+GenericName=Medidor de Cores
+GenericName[en]=Digital Color Meter
+Comment=Mostra a cor dos pixels sob o ponteiro em RGB, porcentagem, hexadecimal ou 16 bits
+Comment[en]=Shows the colour of the pixels under the pointer as RGB, percentage, hexadecimal or 16-bit
+Exec=macbook-medidor-cores
+Icon=macbook-medidor-cores
+Terminal=false
+Categories=Graphics;Utility;Qt;
+Keywords=cor;cores;medidor;conta-gotas;pipeta;rgb;hexadecimal;pixel;color meter;digital color meter;colour picker;
+StartupWMClass=macbook-medidor-cores
+StartupNotify=true
