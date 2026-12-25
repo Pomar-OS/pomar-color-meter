@@ -991,7 +991,7 @@ class Medidor(QMainWindow):
             self.a_espacos[k] = a
         m.addSeparator()
         self.a_trava = acao(m, 'Travar Posição', 'Ctrl+L', lambda: self.alternar_trava('xy'), marcavel=True)
-        self.a_trava_x = acao(m, 'Travar X', ['Ctrl+X', 'Ctrl+Shift+X'], lambda: self.alternar_trava('x'), marcavel=True)
+        self.a_trava_x = acao(m, 'Travar X', ['Ctrl+X', 'Shift+Delete', 'Ctrl+Shift+X'], lambda: self.alternar_trava('x'), marcavel=True)
         self.a_trava_y = acao(m, 'Travar Y', ['Ctrl+Y', 'Ctrl+Shift+Y'], lambda: self.alternar_trava('y'), marcavel=True)
         self.a_manter = acao(m, 'Manter Abertura Bloqueada', None, self.alternar_manter, marcavel=True)
         self._marcar_travas()
